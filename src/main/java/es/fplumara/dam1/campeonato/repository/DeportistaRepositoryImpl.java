@@ -4,7 +4,7 @@ import es.fplumara.dam1.campeonato.model.Deportista;
 
 import java.util.*;
 
-public class DeportistaRepositoryImpl implements DepositarRepository {
+public class DeportistaRepositoryImpl implements DeportistaRepository {
     //creo el mapa
     Map<String, Deportista> datos = new HashMap<>();
 
